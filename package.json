@@ -1,0 +1,1 @@
+{"description":"Israeli apartment value estimator: comparable transactions + hedonic adjustments, zero dependencies, no LLM tokens.","engines":{"node":">=18"},"license":"MIT","main":"estimator.mjs","name":"apartment-value-estimator","scripts":{"estimate":"node estimator.mjs","test":"node --test"},"type":"module","version":"0.1.0"}
